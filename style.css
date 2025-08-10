@@ -1,0 +1,16 @@
+body  {
+    background-color: aliceblue;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    height: 100vh;
+}
+
+form{
+     width: 300px;
+     padding: 15px;
+     text-align: left;
+}
